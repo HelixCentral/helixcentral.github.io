@@ -25,7 +25,8 @@ owner is written in Vietnamese.
     `Indexes:` frontmatter property, and the index shows its members with a Dataview table.
     `home.md` is the root index.
   - `Templates/` — Templater templates (`<% tp.* %>` syntax). A series of notes gets its own template.
-  - `Kanban-Task/` — Kanban plugin boards.
+  - No task board. This repo's tasks are cards on the board in the `helix-doc-private` repo (the
+    owner's decision, 2026-12-20). Do not add a board here.
   - `Global Hotkeys.md` — the hotkey guide for the vault.
 - Each topic gets its own folder; a series gets a template in `Templates/` (see `README.md`).
 - `.obsidian/` (repo root) and `secondBrain/.obsidian/` are two separate Obsidian configs with
