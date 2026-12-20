@@ -33,6 +33,10 @@ Assume that a file that is committed is published.
   - `<type>` is one of the commit types: `feat`, `fix`, `docs`, `refactor`, `chore`.
   - `<description>` is short English in lowercase kebab-case: letters, digits and hyphens.
   - Examples: `feat/helix-site-skeleton`, `fix/broken-index-links`, `chore/obsidian-hotkeys`.
+- **Every new branch follows that convention, never an auto-generated name.** Whoever creates a
+  branch, a session, a run or a person, names it `<type>/<description>`. Never create or push a
+  branch with an auto-generated or random name such as `claude/<random-words>` (the owner's rule,
+  2026-12-20).
 - **Never force-push** unless the owner asked for that rewrite. A normal push is a fast-forward.
 - **Pull before every push.** More than one machine can push, so a remote that moved is normal. Run
   `git fetch`, then `git pull --rebase origin <branch>`. On a conflict: `git rebase --abort`, tell
